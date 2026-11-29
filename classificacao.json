@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T08:35:45.885651+00:00",
+  "fetchedAt": "2026-11-29T17:39:04.108465+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -68,24 +68,24 @@
       "sourceId": "4057"
     },
     {
+      "id": 3429601513,
+      "name": "Napoli",
+      "points": 19,
+      "played": 13,
+      "goalsFor": 19,
+      "goalsAgainst": 14,
+      "position": 7,
+      "sourceId": "114"
+    },
+    {
       "id": 663567942,
       "name": "Bologna",
       "points": 19,
       "played": 13,
       "goalsFor": 17,
       "goalsAgainst": 15,
-      "position": 7,
-      "sourceId": "107"
-    },
-    {
-      "id": 3429601513,
-      "name": "Napoli",
-      "points": 18,
-      "played": 12,
-      "goalsFor": 19,
-      "goalsAgainst": 14,
       "position": 8,
-      "sourceId": "114"
+      "sourceId": "107"
     },
     {
       "id": 2032542557,
@@ -171,20 +171,30 @@
       "id": 882974108,
       "name": "Fiorentina",
       "points": 9,
-      "played": 12,
+      "played": 13,
       "goalsFor": 17,
-      "goalsAgainst": 28,
+      "goalsAgainst": 29,
       "position": 17,
       "sourceId": "109"
     },
     {
+      "id": 3350935335,
+      "name": "Udinese",
+      "points": 9,
+      "played": 13,
+      "goalsFor": 14,
+      "goalsAgainst": 26,
+      "position": 18,
+      "sourceId": "118"
+    },
+    {
       "id": 611870388,
       "name": "Sassuolo",
-      "points": 8,
-      "played": 12,
+      "points": 9,
+      "played": 13,
       "goalsFor": 16,
       "goalsAgainst": 31,
-      "position": 18,
+      "position": 19,
       "sourceId": "3997"
     },
     {
@@ -194,18 +204,8 @@
       "played": 13,
       "goalsFor": 10,
       "goalsAgainst": 25,
-      "position": 19,
-      "sourceId": "115"
-    },
-    {
-      "id": 3350935335,
-      "name": "Udinese",
-      "points": 6,
-      "played": 12,
-      "goalsFor": 13,
-      "goalsAgainst": 26,
       "position": 20,
-      "sourceId": "118"
+      "sourceId": "115"
     }
   ]
 }

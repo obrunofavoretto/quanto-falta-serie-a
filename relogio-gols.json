@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T08:35:45.885651+00:00",
+  "fetchedAt": "2026-11-29T17:39:04.108465+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -53,16 +53,16 @@
       "completed": 13
     },
     {
+      "id": 3429601513,
+      "name": "Napoli",
+      "sourceId": "114",
+      "completed": 13
+    },
+    {
       "id": 663567942,
       "name": "Bologna",
       "sourceId": "107",
       "completed": 13
-    },
-    {
-      "id": 3429601513,
-      "name": "Napoli",
-      "sourceId": "114",
-      "completed": 12
     },
     {
       "id": 2032542557,
@@ -116,25 +116,25 @@
       "id": 882974108,
       "name": "Fiorentina",
       "sourceId": "109",
-      "completed": 12
-    },
-    {
-      "id": 611870388,
-      "name": "Sassuolo",
-      "sourceId": "3997",
-      "completed": 12
-    },
-    {
-      "id": 3463794015,
-      "name": "Parma",
-      "sourceId": "115",
       "completed": 13
     },
     {
       "id": 3350935335,
       "name": "Udinese",
       "sourceId": "118",
-      "completed": 12
+      "completed": 13
+    },
+    {
+      "id": 611870388,
+      "name": "Sassuolo",
+      "sourceId": "3997",
+      "completed": 13
+    },
+    {
+      "id": 3463794015,
+      "name": "Parma",
+      "sourceId": "115",
+      "completed": 13
     }
   ],
   "matches": [
@@ -3535,8 +3535,36 @@
       ],
       "firstScorer": 3417040367,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401875031",
+      "date": "2026-11-29T11:30Z",
+      "home": 3350935335,
+      "away": 882974108,
+      "hg": 1,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 3350935335,
+          "minute": "8",
+          "bin": 0
+        }
+      ],
+      "firstScorer": 3350935335,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401874992",
+      "date": "2026-11-29T14:00Z",
+      "home": 611870388,
+      "away": 3429601513,
+      "hg": 0,
+      "ag": 0,
+      "goals": [],
+      "firstScorer": null,
+      "firstGoalStatus": "goalless"
     }
   ],
-  "completedMatches": 124,
+  "completedMatches": 126,
   "excluded": []
 }
