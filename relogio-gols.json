@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:39:04.108465+00:00",
+  "fetchedAt": "2026-11-29T23:56:45.575931+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -23,27 +23,27 @@
       "completed": 13
     },
     {
+      "id": 2267057376,
+      "name": "Roma",
+      "sourceId": "104",
+      "completed": 13
+    },
+    {
       "id": 3417040367,
       "name": "Inter Milan",
       "sourceId": "110",
       "completed": 13
     },
     {
-      "id": 2267057376,
-      "name": "Roma",
-      "sourceId": "104",
-      "completed": 12
+      "id": 2777383916,
+      "name": "Como",
+      "sourceId": "2572",
+      "completed": 13
     },
     {
       "id": 2034419792,
       "name": "AC Milan",
       "sourceId": "103",
-      "completed": 12
-    },
-    {
-      "id": 2777383916,
-      "name": "Como",
-      "sourceId": "2572",
       "completed": 12
     },
     {
@@ -68,7 +68,7 @@
       "id": 2032542557,
       "name": "Juventus",
       "sourceId": "111",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 3939292337,
@@ -104,7 +104,7 @@
       "id": 1713673705,
       "name": "Monza",
       "sourceId": "4007",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 1063453040,
@@ -3563,8 +3563,67 @@
       "goals": [],
       "firstScorer": null,
       "firstGoalStatus": "goalless"
+    },
+    {
+      "id": "401874769",
+      "date": "2026-11-29T17:00Z",
+      "home": 2267057376,
+      "away": 1713673705,
+      "hg": 4,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 2267057376,
+          "minute": "12",
+          "bin": 0
+        },
+        {
+          "team": 2267057376,
+          "minute": "24",
+          "bin": 1
+        },
+        {
+          "team": 2267057376,
+          "minute": "36",
+          "bin": 2
+        },
+        {
+          "team": 2267057376,
+          "minute": "90+1",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 2267057376,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401874994",
+      "date": "2026-11-29T19:45Z",
+      "home": 2777383916,
+      "away": 2032542557,
+      "hg": 3,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 2777383916,
+          "minute": "45+1",
+          "bin": 3
+        },
+        {
+          "team": 2777383916,
+          "minute": "63",
+          "bin": 5
+        },
+        {
+          "team": 2777383916,
+          "minute": "80",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 2777383916,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 126,
+  "completedMatches": 128,
   "excluded": []
 }

@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:39:04.108465+00:00",
+  "fetchedAt": "2026-11-29T23:56:45.575931+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -18,24 +18,34 @@
       "sourceId": "112"
     },
     {
+      "id": 2267057376,
+      "name": "Roma",
+      "points": 33,
+      "played": 13,
+      "goalsFor": 40,
+      "goalsAgainst": 11,
+      "position": 2,
+      "sourceId": "104"
+    },
+    {
       "id": 3417040367,
       "name": "Inter Milan",
       "points": 32,
       "played": 13,
       "goalsFor": 36,
       "goalsAgainst": 17,
-      "position": 2,
+      "position": 3,
       "sourceId": "110"
     },
     {
-      "id": 2267057376,
-      "name": "Roma",
-      "points": 30,
-      "played": 12,
-      "goalsFor": 36,
-      "goalsAgainst": 11,
-      "position": 3,
-      "sourceId": "104"
+      "id": 2777383916,
+      "name": "Como",
+      "points": 29,
+      "played": 13,
+      "goalsFor": 23,
+      "goalsAgainst": 10,
+      "position": 4,
+      "sourceId": "2572"
     },
     {
       "id": 2034419792,
@@ -44,18 +54,8 @@
       "played": 12,
       "goalsFor": 28,
       "goalsAgainst": 14,
-      "position": 4,
-      "sourceId": "103"
-    },
-    {
-      "id": 2777383916,
-      "name": "Como",
-      "points": 26,
-      "played": 12,
-      "goalsFor": 20,
-      "goalsAgainst": 10,
       "position": 5,
-      "sourceId": "2572"
+      "sourceId": "103"
     },
     {
       "id": 3551984340,
@@ -91,9 +91,9 @@
       "id": 2032542557,
       "name": "Juventus",
       "points": 18,
-      "played": 12,
+      "played": 13,
       "goalsFor": 15,
-      "goalsAgainst": 22,
+      "goalsAgainst": 25,
       "position": 9,
       "sourceId": "111"
     },
@@ -151,9 +151,9 @@
       "id": 1713673705,
       "name": "Monza",
       "points": 10,
-      "played": 12,
+      "played": 13,
       "goalsFor": 20,
-      "goalsAgainst": 25,
+      "goalsAgainst": 29,
       "position": 15,
       "sourceId": "4007"
     },
