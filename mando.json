@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-30T21:11:23.068769+00:00",
+  "fetchedAt": "2026-12-01T10:38:41.818294+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -72,6 +72,28 @@
       }
     },
     {
+      "id": 2034419792,
+      "name": "AC Milan",
+      "home": {
+        "played": 6,
+        "points": 15,
+        "wins": 5,
+        "draws": 0,
+        "losses": 1,
+        "goalsFor": 18,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 7,
+        "points": 15,
+        "wins": 4,
+        "draws": 3,
+        "losses": 0,
+        "goalsFor": 11,
+        "goalsAgainst": 6
+      }
+    },
+    {
       "id": 2777383916,
       "name": "Como",
       "home": {
@@ -91,28 +113,6 @@
         "losses": 2,
         "goalsFor": 13,
         "goalsAgainst": 9
-      }
-    },
-    {
-      "id": 2034419792,
-      "name": "AC Milan",
-      "home": {
-        "played": 6,
-        "points": 15,
-        "wins": 5,
-        "draws": 0,
-        "losses": 1,
-        "goalsFor": 18,
-        "goalsAgainst": 8
-      },
-      "away": {
-        "played": 6,
-        "points": 12,
-        "wins": 3,
-        "draws": 3,
-        "losses": 0,
-        "goalsFor": 10,
-        "goalsAgainst": 6
       }
     },
     {
@@ -251,13 +251,13 @@
       "id": 3980540039,
       "name": "Cagliari",
       "home": {
-        "played": 5,
+        "played": 6,
         "points": 7,
         "wins": 2,
         "draws": 1,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 3,
-        "goalsAgainst": 4
+        "goalsAgainst": 5
       },
       "away": {
         "played": 7,
