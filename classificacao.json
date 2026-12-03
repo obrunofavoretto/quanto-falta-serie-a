@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-02T08:44:16.325638+00:00",
+  "fetchedAt": "2026-12-03T11:16:13.761281+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -68,23 +68,13 @@
       "sourceId": "4057"
     },
     {
-      "id": 2032542557,
-      "name": "Juventus",
-      "points": 21,
-      "played": 13,
-      "goalsFor": 19,
-      "goalsAgainst": 15,
-      "position": 7,
-      "sourceId": "111"
-    },
-    {
       "id": 3429601513,
       "name": "Napoli",
       "points": 19,
       "played": 13,
       "goalsFor": 19,
       "goalsAgainst": 14,
-      "position": 8,
+      "position": 7,
       "sourceId": "114"
     },
     {
@@ -94,7 +84,7 @@
       "played": 13,
       "goalsFor": 17,
       "goalsAgainst": 15,
-      "position": 9,
+      "position": 8,
       "sourceId": "107"
     },
     {
@@ -104,8 +94,18 @@
       "played": 13,
       "goalsFor": 23,
       "goalsAgainst": 25,
-      "position": 10,
+      "position": 9,
       "sourceId": "105"
+    },
+    {
+      "id": 2032542557,
+      "name": "Juventus",
+      "points": 18,
+      "played": 13,
+      "goalsFor": 15,
+      "goalsAgainst": 25,
+      "position": 10,
+      "sourceId": "111"
     },
     {
       "id": 3939292337,
@@ -138,13 +138,23 @@
       "sourceId": "239"
     },
     {
+      "id": 3465326976,
+      "name": "Venezia",
+      "points": 10,
+      "played": 13,
+      "goalsFor": 18,
+      "goalsAgainst": 21,
+      "position": 14,
+      "sourceId": "17530"
+    },
+    {
       "id": 1713673705,
       "name": "Monza",
       "points": 10,
       "played": 13,
       "goalsFor": 20,
       "goalsAgainst": 29,
-      "position": 14,
+      "position": 15,
       "sourceId": "4007"
     },
     {
@@ -154,7 +164,7 @@
       "played": 13,
       "goalsFor": 13,
       "goalsAgainst": 27,
-      "position": 15,
+      "position": 16,
       "sourceId": "113"
     },
     {
@@ -164,7 +174,7 @@
       "played": 13,
       "goalsFor": 17,
       "goalsAgainst": 29,
-      "position": 16,
+      "position": 17,
       "sourceId": "109"
     },
     {
@@ -174,7 +184,7 @@
       "played": 13,
       "goalsFor": 14,
       "goalsAgainst": 26,
-      "position": 17,
+      "position": 18,
       "sourceId": "118"
     },
     {
@@ -184,7 +194,7 @@
       "played": 13,
       "goalsFor": 16,
       "goalsAgainst": 31,
-      "position": 18,
+      "position": 19,
       "sourceId": "3997"
     },
     {
@@ -194,18 +204,8 @@
       "played": 13,
       "goalsFor": 10,
       "goalsAgainst": 25,
-      "position": 19,
-      "sourceId": "115"
-    },
-    {
-      "id": 3465326976,
-      "name": "Venezia",
-      "points": 7,
-      "played": 13,
-      "goalsFor": 8,
-      "goalsAgainst": 25,
       "position": 20,
-      "sourceId": "17530"
+      "sourceId": "115"
     }
   ]
 }
