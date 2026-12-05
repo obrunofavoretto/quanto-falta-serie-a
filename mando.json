@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-05T07:25:04.915668+00:00",
+  "fetchedAt": "2026-12-05T17:01:09.010039+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -106,13 +106,13 @@
         "goalsAgainst": 1
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 13,
         "wins": 4,
         "draws": 1,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 13,
-        "goalsAgainst": 9
+        "goalsAgainst": 11
       }
     },
     {
@@ -295,12 +295,12 @@
       "id": 1713673705,
       "name": "Monza",
       "home": {
-        "played": 6,
-        "points": 9,
-        "wins": 3,
+        "played": 7,
+        "points": 12,
+        "wins": 4,
         "draws": 0,
         "losses": 3,
-        "goalsFor": 12,
+        "goalsFor": 14,
         "goalsAgainst": 9
       },
       "away": {

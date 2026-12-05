@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-05T07:25:04.915668+00:00",
+  "fetchedAt": "2026-12-05T17:01:09.010039+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -586,11 +586,24 @@
       "id": 2777383916,
       "name": "Como",
       "points": 29,
-      "played": 13,
+      "played": 14,
       "goalsFor": 23,
-      "goalsAgainst": 10,
+      "goalsAgainst": 12,
       "position": 5,
       "recent": [
+        {
+          "id": "401874975",
+          "date": 1796479200000,
+          "home": "Monza",
+          "away": "Como",
+          "hg": 2,
+          "ag": 0,
+          "points": 0,
+          "opponent": "Monza",
+          "venue": "Fora",
+          "score": "0–2",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401874994",
           "date": 1795981500000,
@@ -707,23 +720,10 @@
           "venue": "Fora",
           "score": "0–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874933",
-          "date": 1789403400000,
-          "home": "Como",
-          "away": "Parma",
-          "hg": 2,
-          "ag": 1,
-          "points": 3,
-          "opponent": "Parma",
-          "venue": "Casa",
-          "score": "2–1",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401874994",
-      "lastMatchDate": 1795981500000,
+      "lastMatchId": "401874975",
+      "lastMatchDate": 1796479200000,
       "sourceId": "2572"
     },
     {
@@ -1881,12 +1881,25 @@
     {
       "id": 1713673705,
       "name": "Monza",
-      "points": 10,
-      "played": 13,
-      "goalsFor": 20,
+      "points": 13,
+      "played": 14,
+      "goalsFor": 22,
       "goalsAgainst": 29,
       "position": 14,
       "recent": [
+        {
+          "id": "401874975",
+          "date": 1796479200000,
+          "home": "Monza",
+          "away": "Como",
+          "hg": 2,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Como",
+          "venue": "Casa",
+          "score": "2–0",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401874769",
           "date": 1795971600000,
@@ -2003,23 +2016,10 @@
           "venue": "Casa",
           "score": "2–1",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874936",
-          "date": 1789304400000,
-          "home": "Lecce",
-          "away": "Monza",
-          "hg": 3,
-          "ag": 2,
-          "points": 0,
-          "opponent": "Lecce",
-          "venue": "Fora",
-          "score": "2–3",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401874769",
-      "lastMatchDate": 1795971600000,
+      "lastMatchId": "401874975",
+      "lastMatchDate": 1796479200000,
       "sourceId": "4007"
     },
     {
@@ -4215,14 +4215,6 @@
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
-    },
-    {
-      "id": "1713673705-2777383916",
-      "home": 1713673705,
-      "away": 2777383916,
-      "date": 1796479200000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
     },
     {
       "id": "1713673705-3551984340",

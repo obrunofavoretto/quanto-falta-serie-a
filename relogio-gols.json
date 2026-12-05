@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-05T07:25:04.915668+00:00",
+  "fetchedAt": "2026-12-05T17:01:09.010039+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -44,7 +44,7 @@
       "id": 2777383916,
       "name": "Como",
       "sourceId": "2572",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 3551984340,
@@ -98,7 +98,7 @@
       "id": 1713673705,
       "name": "Monza",
       "sourceId": "4007",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 1063453040,
@@ -3715,8 +3715,30 @@
       ],
       "firstScorer": 663567942,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401874975",
+      "date": "2026-12-05T14:00Z",
+      "home": 1713673705,
+      "away": 2777383916,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 1713673705,
+          "minute": "29",
+          "bin": 1
+        },
+        {
+          "team": 1713673705,
+          "minute": "56",
+          "bin": 4
+        }
+      ],
+      "firstScorer": 1713673705,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 131,
+  "completedMatches": 132,
   "excluded": []
 }
