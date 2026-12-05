@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-05T17:01:09.010039+00:00",
+  "fetchedAt": "2026-12-05T23:02:10.778768+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -32,7 +32,7 @@
       "id": 3417040367,
       "name": "Inter Milan",
       "sourceId": "110",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 2034419792,
@@ -50,7 +50,7 @@
       "id": 3551984340,
       "name": "Frosinone",
       "sourceId": "4057",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 663567942,
@@ -68,7 +68,7 @@
       "id": 3429601513,
       "name": "Napoli",
       "sourceId": "114",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 2503137536,
@@ -104,7 +104,7 @@
       "id": 1063453040,
       "name": "Lecce",
       "sourceId": "113",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 882974108,
@@ -3737,8 +3737,77 @@
       ],
       "firstScorer": 1713673705,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401875023",
+      "date": "2026-12-05T17:00Z",
+      "home": 3551984340,
+      "away": 3417040367,
+      "hg": 4,
+      "ag": 4,
+      "goals": [
+        {
+          "team": 3551984340,
+          "minute": "2",
+          "bin": 0
+        },
+        {
+          "team": 3417040367,
+          "minute": "9",
+          "bin": 0
+        },
+        {
+          "team": 3551984340,
+          "minute": "23",
+          "bin": 1
+        },
+        {
+          "team": 3551984340,
+          "minute": "30",
+          "bin": 1
+        },
+        {
+          "team": 3551984340,
+          "minute": "45+2",
+          "bin": 3
+        },
+        {
+          "team": 3417040367,
+          "minute": "73",
+          "bin": 5
+        },
+        {
+          "team": 3417040367,
+          "minute": "90",
+          "bin": 6
+        },
+        {
+          "team": 3417040367,
+          "minute": "90+1",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 3551984340,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401874788",
+      "date": "2026-12-05T19:45Z",
+      "home": 3429601513,
+      "away": 1063453040,
+      "hg": 0,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 1063453040,
+          "minute": "10",
+          "bin": 0
+        }
+      ],
+      "firstScorer": 1063453040,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 132,
+  "completedMatches": 134,
   "excluded": []
 }
