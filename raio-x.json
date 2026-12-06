@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-06T03:51:24.513683+00:00",
+  "fetchedAt": "2026-12-06T13:11:38.919601+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -3924,9 +3924,9 @@
       "id": "3939292337-4280391182",
       "home": 3939292337,
       "away": 4280391182,
-      "date": 1796556600000,
+      "date": null,
       "round": "Rodada a confirmar",
-      "status": "scheduled"
+      "status": "pending"
     },
     {
       "id": "3939292337-1713673705",
