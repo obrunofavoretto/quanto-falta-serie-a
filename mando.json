@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-07T14:59:29.514663+00:00",
+  "fetchedAt": "2026-12-08T04:13:04.026982+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -138,28 +138,6 @@
       }
     },
     {
-      "id": 2032542557,
-      "name": "Juventus",
-      "home": {
-        "played": 7,
-        "points": 16,
-        "wins": 5,
-        "draws": 1,
-        "losses": 1,
-        "goalsFor": 15,
-        "goalsAgainst": 4
-      },
-      "away": {
-        "played": 7,
-        "points": 8,
-        "wins": 2,
-        "draws": 2,
-        "losses": 3,
-        "goalsFor": 8,
-        "goalsAgainst": 11
-      }
-    },
-    {
       "id": 663567942,
       "name": "Bologna",
       "home": {
@@ -179,6 +157,28 @@
         "losses": 2,
         "goalsFor": 10,
         "goalsAgainst": 6
+      }
+    },
+    {
+      "id": 2032542557,
+      "name": "Juventus",
+      "home": {
+        "played": 7,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 11,
+        "goalsAgainst": 14
+      },
+      "away": {
+        "played": 7,
+        "points": 8,
+        "wins": 2,
+        "draws": 2,
+        "losses": 3,
+        "goalsFor": 8,
+        "goalsAgainst": 11
       }
     },
     {
@@ -260,13 +260,13 @@
         "goalsAgainst": 5
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 9,
         "wins": 3,
         "draws": 0,
-        "losses": 4,
-        "goalsFor": 7,
-        "goalsAgainst": 13
+        "losses": 5,
+        "goalsFor": 8,
+        "goalsAgainst": 16
       }
     },
     {
@@ -289,6 +289,28 @@
         "losses": 3,
         "goalsFor": 9,
         "goalsAgainst": 9
+      }
+    },
+    {
+      "id": 3465326976,
+      "name": "Venezia",
+      "home": {
+        "played": 8,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 4,
+        "goalsFor": 7,
+        "goalsAgainst": 12
+      },
+      "away": {
+        "played": 6,
+        "points": 3,
+        "wins": 1,
+        "draws": 0,
+        "losses": 5,
+        "goalsFor": 13,
+        "goalsAgainst": 10
       }
     },
     {
@@ -339,13 +361,13 @@
       "id": 882974108,
       "name": "Fiorentina",
       "home": {
-        "played": 6,
-        "points": 3,
-        "wins": 0,
+        "played": 7,
+        "points": 6,
+        "wins": 1,
         "draws": 3,
         "losses": 3,
-        "goalsFor": 7,
-        "goalsAgainst": 13
+        "goalsFor": 10,
+        "goalsAgainst": 14
       },
       "away": {
         "played": 7,
@@ -370,13 +392,13 @@
         "goalsAgainst": 16
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 1,
         "wins": 0,
         "draws": 1,
-        "losses": 5,
-        "goalsFor": 6,
-        "goalsAgainst": 15
+        "losses": 6,
+        "goalsFor": 7,
+        "goalsAgainst": 17
       }
     },
     {
@@ -421,28 +443,6 @@
         "losses": 6,
         "goalsFor": 5,
         "goalsAgainst": 13
-      }
-    },
-    {
-      "id": 3465326976,
-      "name": "Venezia",
-      "home": {
-        "played": 7,
-        "points": 7,
-        "wins": 2,
-        "draws": 1,
-        "losses": 4,
-        "goalsFor": 5,
-        "goalsAgainst": 11
-      },
-      "away": {
-        "played": 6,
-        "points": 0,
-        "wins": 0,
-        "draws": 0,
-        "losses": 6,
-        "goalsFor": 3,
-        "goalsAgainst": 14
       }
     }
   ]
