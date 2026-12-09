@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-08T16:30:08.856728+00:00",
+  "fetchedAt": "2026-12-09T02:27:01.837409+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -53,15 +53,15 @@
       "completed": 14
     },
     {
-      "id": 663567942,
-      "name": "Bologna",
-      "sourceId": "107",
-      "completed": 14
-    },
-    {
       "id": 2032542557,
       "name": "Juventus",
       "sourceId": "111",
+      "completed": 14
+    },
+    {
+      "id": 663567942,
+      "name": "Bologna",
+      "sourceId": "107",
       "completed": 14
     },
     {
@@ -95,12 +95,6 @@
       "completed": 14
     },
     {
-      "id": 3465326976,
-      "name": "Venezia",
-      "sourceId": "17530",
-      "completed": 14
-    },
-    {
       "id": 1713673705,
       "name": "Monza",
       "sourceId": "4007",
@@ -116,6 +110,12 @@
       "id": 882974108,
       "name": "Fiorentina",
       "sourceId": "109",
+      "completed": 14
+    },
+    {
+      "id": 3465326976,
+      "name": "Venezia",
+      "sourceId": "17530",
       "completed": 14
     },
     {
@@ -3272,6 +3272,38 @@
         }
       ],
       "firstScorer": 3429601513,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401875008",
+      "date": "2026-11-22T11:30Z",
+      "home": 2032542557,
+      "away": 3465326976,
+      "hg": 4,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 2032542557,
+          "minute": "53",
+          "bin": 4
+        },
+        {
+          "team": 2032542557,
+          "minute": "59",
+          "bin": 4
+        },
+        {
+          "team": 2032542557,
+          "minute": "65",
+          "bin": 5
+        },
+        {
+          "team": 2032542557,
+          "minute": "71",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 2032542557,
       "firstGoalStatus": "known"
     },
     {
