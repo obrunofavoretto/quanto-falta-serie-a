@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-09T16:21:00.458357+00:00",
+  "fetchedAt": "2026-12-10T06:43:59.682547+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -68,24 +68,24 @@
       "sourceId": "4057"
     },
     {
-      "id": 2032542557,
-      "name": "Juventus",
-      "points": 24,
-      "played": 14,
-      "goalsFor": 23,
-      "goalsAgainst": 15,
-      "position": 7,
-      "sourceId": "111"
-    },
-    {
       "id": 663567942,
       "name": "Bologna",
       "points": 22,
       "played": 14,
       "goalsFor": 18,
       "goalsAgainst": 15,
-      "position": 8,
+      "position": 7,
       "sourceId": "107"
+    },
+    {
+      "id": 2032542557,
+      "name": "Juventus",
+      "points": 21,
+      "played": 14,
+      "goalsFor": 19,
+      "goalsAgainst": 25,
+      "position": 8,
+      "sourceId": "111"
     },
     {
       "id": 3429601513,
@@ -138,13 +138,23 @@
       "sourceId": "239"
     },
     {
+      "id": 3465326976,
+      "name": "Venezia",
+      "points": 13,
+      "played": 14,
+      "goalsFor": 20,
+      "goalsAgainst": 22,
+      "position": 14,
+      "sourceId": "17530"
+    },
+    {
       "id": 1713673705,
       "name": "Monza",
       "points": 13,
       "played": 14,
       "goalsFor": 22,
       "goalsAgainst": 29,
-      "position": 14,
+      "position": 15,
       "sourceId": "4007"
     },
     {
@@ -154,7 +164,7 @@
       "played": 14,
       "goalsFor": 14,
       "goalsAgainst": 27,
-      "position": 15,
+      "position": 16,
       "sourceId": "113"
     },
     {
@@ -164,18 +174,8 @@
       "played": 14,
       "goalsFor": 20,
       "goalsAgainst": 30,
-      "position": 16,
-      "sourceId": "109"
-    },
-    {
-      "id": 3465326976,
-      "name": "Venezia",
-      "points": 10,
-      "played": 14,
-      "goalsFor": 10,
-      "goalsAgainst": 26,
       "position": 17,
-      "sourceId": "17530"
+      "sourceId": "109"
     },
     {
       "id": 611870388,
