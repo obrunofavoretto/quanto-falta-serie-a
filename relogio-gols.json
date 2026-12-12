@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-11T14:51:05.500923+00:00",
+  "fetchedAt": "2026-12-12T07:34:55.111713+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -50,7 +50,7 @@
       "id": 3551984340,
       "name": "Frosinone",
       "sourceId": "4057",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 2032542557,
@@ -128,7 +128,7 @@
       "id": 3350935335,
       "name": "Udinese",
       "sourceId": "118",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 3463794015,
@@ -3978,8 +3978,45 @@
       ],
       "firstScorer": 3980540039,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401874775",
+      "date": "2026-12-11T19:45Z",
+      "home": 3350935335,
+      "away": 3551984340,
+      "hg": 2,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 3551984340,
+          "minute": "3",
+          "bin": 0
+        },
+        {
+          "team": 3551984340,
+          "minute": "10",
+          "bin": 0
+        },
+        {
+          "team": 3350935335,
+          "minute": "32",
+          "bin": 2
+        },
+        {
+          "team": 3350935335,
+          "minute": "75",
+          "bin": 5
+        },
+        {
+          "team": 3551984340,
+          "minute": "90+3",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 3551984340,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 140,
+  "completedMatches": 141,
   "excluded": []
 }
