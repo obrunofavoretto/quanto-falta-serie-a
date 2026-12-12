@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-12T07:34:55.111713+00:00",
+  "fetchedAt": "2026-12-12T23:57:09.630383+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -44,7 +44,7 @@
       "id": 2777383916,
       "name": "Como",
       "sourceId": "2572",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 3551984340,
@@ -62,7 +62,7 @@
       "id": 663567942,
       "name": "Bologna",
       "sourceId": "107",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 3429601513,
@@ -86,7 +86,7 @@
       "id": 3980540039,
       "name": "Cagliari",
       "sourceId": "2925",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 4280391182,
@@ -104,7 +104,7 @@
       "id": 1063453040,
       "name": "Lecce",
       "sourceId": "113",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 882974108,
@@ -113,16 +113,16 @@
       "completed": 14
     },
     {
-      "id": 3465326976,
-      "name": "Venezia",
-      "sourceId": "17530",
-      "completed": 14
-    },
-    {
       "id": 611870388,
       "name": "Sassuolo",
       "sourceId": "3997",
-      "completed": 14
+      "completed": 15
+    },
+    {
+      "id": 3465326976,
+      "name": "Venezia",
+      "sourceId": "17530",
+      "completed": 15
     },
     {
       "id": 3350935335,
@@ -4015,8 +4015,63 @@
       ],
       "firstScorer": 3551984340,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401874820",
+      "date": "2026-12-12T14:00Z",
+      "home": 3980540039,
+      "away": 3465326976,
+      "hg": 0,
+      "ag": 0,
+      "goals": [],
+      "firstScorer": null,
+      "firstGoalStatus": "goalless"
+    },
+    {
+      "id": "401874982",
+      "date": "2026-12-12T17:00Z",
+      "home": 1063453040,
+      "away": 611870388,
+      "hg": 0,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 611870388,
+          "minute": "34",
+          "bin": 2
+        }
+      ],
+      "firstScorer": 611870388,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401874821",
+      "date": "2026-12-12T19:45Z",
+      "home": 2777383916,
+      "away": 663567942,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 663567942,
+          "minute": "31",
+          "bin": 2
+        },
+        {
+          "team": 2777383916,
+          "minute": "70",
+          "bin": 5
+        },
+        {
+          "team": 2777383916,
+          "minute": "76",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 663567942,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 141,
+  "completedMatches": 144,
   "excluded": []
 }
