@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-14T04:56:33.224544+00:00",
+  "fetchedAt": "2026-12-14T22:15:16.356690+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -56,12 +56,18 @@
       "id": 2032542557,
       "name": "Juventus",
       "sourceId": "111",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 663567942,
       "name": "Bologna",
       "sourceId": "107",
+      "completed": 15
+    },
+    {
+      "id": 2503137536,
+      "name": "Atalanta",
+      "sourceId": "105",
       "completed": 15
     },
     {
@@ -71,16 +77,10 @@
       "completed": 15
     },
     {
-      "id": 2503137536,
-      "name": "Atalanta",
-      "sourceId": "105",
-      "completed": 14
-    },
-    {
       "id": 3939292337,
       "name": "Genoa",
       "sourceId": "3263",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 3980540039,
@@ -98,7 +98,7 @@
       "id": 1713673705,
       "name": "Monza",
       "sourceId": "4007",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 1063453040,
@@ -4178,8 +4178,62 @@
       ],
       "firstScorer": 2034419792,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401875032",
+      "date": "2026-12-14T17:30Z",
+      "home": 2503137536,
+      "away": 3939292337,
+      "hg": 3,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 2503137536,
+          "minute": "28",
+          "bin": 1
+        },
+        {
+          "team": 2503137536,
+          "minute": "56",
+          "bin": 4
+        },
+        {
+          "team": 2503137536,
+          "minute": "90+1",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 2503137536,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401874783",
+      "date": "2026-12-14T19:45Z",
+      "home": 2032542557,
+      "away": 1713673705,
+      "hg": 1,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 2032542557,
+          "minute": "35",
+          "bin": 2
+        },
+        {
+          "team": 1713673705,
+          "minute": "77",
+          "bin": 6
+        },
+        {
+          "team": 1713673705,
+          "minute": "87",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 2032542557,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 148,
+  "completedMatches": 150,
   "excluded": []
 }

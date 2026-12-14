@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-14T04:56:33.224544+00:00",
+  "fetchedAt": "2026-12-14T22:15:16.356690+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -71,9 +71,9 @@
       "id": 2032542557,
       "name": "Juventus",
       "points": 24,
-      "played": 14,
-      "goalsFor": 23,
-      "goalsAgainst": 15,
+      "played": 15,
+      "goalsFor": 24,
+      "goalsAgainst": 17,
       "position": 7,
       "sourceId": "111"
     },
@@ -88,32 +88,32 @@
       "sourceId": "107"
     },
     {
+      "id": 2503137536,
+      "name": "Atalanta",
+      "points": 22,
+      "played": 15,
+      "goalsFor": 28,
+      "goalsAgainst": 27,
+      "position": 9,
+      "sourceId": "105"
+    },
+    {
       "id": 3429601513,
       "name": "Napoli",
       "points": 20,
       "played": 15,
       "goalsFor": 20,
       "goalsAgainst": 16,
-      "position": 9,
-      "sourceId": "114"
-    },
-    {
-      "id": 2503137536,
-      "name": "Atalanta",
-      "points": 19,
-      "played": 14,
-      "goalsFor": 25,
-      "goalsAgainst": 27,
       "position": 10,
-      "sourceId": "105"
+      "sourceId": "114"
     },
     {
       "id": 3939292337,
       "name": "Genoa",
       "points": 17,
-      "played": 14,
+      "played": 15,
       "goalsFor": 15,
-      "goalsAgainst": 22,
+      "goalsAgainst": 25,
       "position": 11,
       "sourceId": "3263"
     },
@@ -140,10 +140,10 @@
     {
       "id": 1713673705,
       "name": "Monza",
-      "points": 13,
-      "played": 14,
-      "goalsFor": 22,
-      "goalsAgainst": 29,
+      "points": 16,
+      "played": 15,
+      "goalsFor": 24,
+      "goalsAgainst": 30,
       "position": 14,
       "sourceId": "4007"
     },
