@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-13T13:06:44.870035+00:00",
+  "fetchedAt": "2026-12-14T04:56:33.224544+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -9,13 +9,13 @@
       "id": 2141390539,
       "name": "Lazio",
       "home": {
-        "played": 7,
-        "points": 17,
-        "wins": 5,
+        "played": 8,
+        "points": 20,
+        "wins": 6,
         "draws": 2,
         "losses": 0,
-        "goalsFor": 15,
-        "goalsAgainst": 7
+        "goalsFor": 17,
+        "goalsAgainst": 8
       },
       "away": {
         "played": 7,
@@ -28,38 +28,16 @@
       }
     },
     {
-      "id": 2267057376,
-      "name": "Roma",
-      "home": {
-        "played": 7,
-        "points": 19,
-        "wins": 6,
-        "draws": 1,
-        "losses": 0,
-        "goalsFor": 21,
-        "goalsAgainst": 5
-      },
-      "away": {
-        "played": 7,
-        "points": 14,
-        "wins": 4,
-        "draws": 2,
-        "losses": 1,
-        "goalsFor": 19,
-        "goalsAgainst": 7
-      }
-    },
-    {
       "id": 3417040367,
       "name": "Inter Milan",
       "home": {
-        "played": 7,
-        "points": 21,
+        "played": 8,
+        "points": 22,
         "wins": 7,
-        "draws": 0,
+        "draws": 1,
         "losses": 0,
-        "goalsFor": 23,
-        "goalsAgainst": 7
+        "goalsFor": 26,
+        "goalsAgainst": 10
       },
       "away": {
         "played": 7,
@@ -84,13 +62,35 @@
         "goalsAgainst": 8
       },
       "away": {
-        "played": 7,
-        "points": 15,
+        "played": 8,
+        "points": 16,
         "wins": 4,
-        "draws": 3,
+        "draws": 4,
         "losses": 0,
-        "goalsFor": 11,
-        "goalsAgainst": 6
+        "goalsFor": 12,
+        "goalsAgainst": 7
+      }
+    },
+    {
+      "id": 2267057376,
+      "name": "Roma",
+      "home": {
+        "played": 7,
+        "points": 19,
+        "wins": 6,
+        "draws": 1,
+        "losses": 0,
+        "goalsFor": 21,
+        "goalsAgainst": 5
+      },
+      "away": {
+        "played": 8,
+        "points": 14,
+        "wins": 4,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 20,
+        "goalsAgainst": 9
       }
     },
     {
@@ -185,13 +185,13 @@
       "id": 3429601513,
       "name": "Napoli",
       "home": {
-        "played": 7,
-        "points": 11,
+        "played": 8,
+        "points": 12,
         "wins": 3,
-        "draws": 2,
+        "draws": 3,
         "losses": 2,
-        "goalsFor": 10,
-        "goalsAgainst": 7
+        "goalsFor": 11,
+        "goalsAgainst": 8
       },
       "away": {
         "played": 7,
@@ -282,13 +282,13 @@
         "goalsAgainst": 13
       },
       "away": {
-        "played": 7,
-        "points": 8,
+        "played": 8,
+        "points": 9,
         "wins": 2,
-        "draws": 2,
+        "draws": 3,
         "losses": 3,
-        "goalsFor": 9,
-        "goalsAgainst": 9
+        "goalsFor": 12,
+        "goalsAgainst": 12
       }
     },
     {
@@ -348,13 +348,13 @@
         "goalsAgainst": 14
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 6,
         "wins": 2,
         "draws": 0,
-        "losses": 5,
+        "losses": 6,
         "goalsFor": 10,
-        "goalsAgainst": 16
+        "goalsAgainst": 17
       }
     },
     {
@@ -377,6 +377,28 @@
         "losses": 6,
         "goalsFor": 8,
         "goalsAgainst": 17
+      }
+    },
+    {
+      "id": 3463794015,
+      "name": "Parma",
+      "home": {
+        "played": 8,
+        "points": 8,
+        "wins": 2,
+        "draws": 2,
+        "losses": 4,
+        "goalsFor": 6,
+        "goalsAgainst": 13
+      },
+      "away": {
+        "played": 7,
+        "points": 3,
+        "wins": 1,
+        "draws": 0,
+        "losses": 6,
+        "goalsFor": 5,
+        "goalsAgainst": 13
       }
     },
     {
@@ -421,28 +443,6 @@
         "losses": 4,
         "goalsFor": 9,
         "goalsAgainst": 16
-      }
-    },
-    {
-      "id": 3463794015,
-      "name": "Parma",
-      "home": {
-        "played": 7,
-        "points": 5,
-        "wins": 1,
-        "draws": 2,
-        "losses": 4,
-        "goalsFor": 5,
-        "goalsAgainst": 13
-      },
-      "away": {
-        "played": 7,
-        "points": 3,
-        "wins": 1,
-        "draws": 0,
-        "losses": 6,
-        "goalsFor": 5,
-        "goalsAgainst": 13
       }
     }
   ]
