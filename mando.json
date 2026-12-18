@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-18T17:37:44.774534+00:00",
+  "fetchedAt": "2026-12-18T21:50:01.267988+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -18,13 +18,13 @@
         "goalsAgainst": 8
       },
       "away": {
-        "played": 7,
-        "points": 19,
-        "wins": 6,
+        "played": 8,
+        "points": 22,
+        "wins": 7,
         "draws": 1,
         "losses": 0,
-        "goalsFor": 17,
-        "goalsAgainst": 5
+        "goalsFor": 23,
+        "goalsAgainst": 7
       }
     },
     {
@@ -40,13 +40,13 @@
         "goalsAgainst": 10
       },
       "away": {
-        "played": 7,
-        "points": 12,
-        "wins": 3,
+        "played": 8,
+        "points": 15,
+        "wins": 4,
         "draws": 3,
         "losses": 1,
-        "goalsFor": 17,
-        "goalsAgainst": 14
+        "goalsFor": 22,
+        "goalsAgainst": 15
       }
     },
     {
@@ -119,13 +119,13 @@
       "id": 3551984340,
       "name": "Frosinone",
       "home": {
-        "played": 8,
+        "played": 9,
         "points": 19,
         "wins": 6,
         "draws": 1,
-        "losses": 1,
-        "goalsFor": 23,
-        "goalsAgainst": 10
+        "losses": 2,
+        "goalsFor": 25,
+        "goalsAgainst": 16
       },
       "away": {
         "played": 7,
@@ -317,13 +317,13 @@
       "id": 1063453040,
       "name": "Lecce",
       "home": {
-        "played": 7,
+        "played": 8,
         "points": 3,
         "wins": 1,
         "draws": 0,
-        "losses": 6,
-        "goalsFor": 6,
-        "goalsAgainst": 15
+        "losses": 7,
+        "goalsFor": 7,
+        "goalsAgainst": 20
       },
       "away": {
         "played": 8,
