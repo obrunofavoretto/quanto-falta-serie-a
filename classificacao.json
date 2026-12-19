@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-19T18:12:54.618699+00:00",
+  "fetchedAt": "2026-12-19T21:58:29.821733+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -30,10 +30,10 @@
     {
       "id": 2034419792,
       "name": "AC Milan",
-      "points": 34,
-      "played": 15,
-      "goalsFor": 31,
-      "goalsAgainst": 15,
+      "points": 35,
+      "played": 16,
+      "goalsFor": 32,
+      "goalsAgainst": 16,
       "position": 3,
       "sourceId": "103"
     },
@@ -50,10 +50,10 @@
     {
       "id": 2777383916,
       "name": "Como",
-      "points": 32,
-      "played": 15,
-      "goalsFor": 25,
-      "goalsAgainst": 13,
+      "points": 33,
+      "played": 16,
+      "goalsFor": 26,
+      "goalsAgainst": 14,
       "position": 5,
       "sourceId": "2572"
     },

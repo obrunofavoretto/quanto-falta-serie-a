@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-19T18:12:54.618699+00:00",
+  "fetchedAt": "2026-12-19T21:58:29.821733+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -297,12 +297,25 @@
     {
       "id": 2034419792,
       "name": "AC Milan",
-      "points": 34,
-      "played": 15,
-      "goalsFor": 31,
-      "goalsAgainst": 15,
+      "points": 35,
+      "played": 16,
+      "goalsFor": 32,
+      "goalsAgainst": 16,
       "position": 3,
       "recent": [
+        {
+          "id": "401875044",
+          "date": 1797699600000,
+          "home": "AC Milan",
+          "away": "Como",
+          "hg": 1,
+          "ag": 1,
+          "points": 1,
+          "opponent": "Como",
+          "venue": "Casa",
+          "score": "1–1",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401875028",
           "date": 1797191100000,
@@ -419,23 +432,10 @@
           "venue": "Casa",
           "score": "3–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874789",
-          "date": 1791734400000,
-          "home": "Sassuolo",
-          "away": "AC Milan",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Sassuolo",
-          "venue": "Fora",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401875028",
-      "lastMatchDate": 1797191100000,
+      "lastMatchId": "401875044",
+      "lastMatchDate": 1797699600000,
       "sourceId": "103"
     },
     {
@@ -585,12 +585,25 @@
     {
       "id": 2777383916,
       "name": "Como",
-      "points": 32,
-      "played": 15,
-      "goalsFor": 25,
-      "goalsAgainst": 13,
+      "points": 33,
+      "played": 16,
+      "goalsFor": 26,
+      "goalsAgainst": 14,
       "position": 5,
       "recent": [
+        {
+          "id": "401875044",
+          "date": 1797699600000,
+          "home": "AC Milan",
+          "away": "Como",
+          "hg": 1,
+          "ag": 1,
+          "points": 1,
+          "opponent": "AC Milan",
+          "venue": "Fora",
+          "score": "1–1",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401874821",
           "date": 1797104700000,
@@ -707,23 +720,10 @@
           "venue": "Fora",
           "score": "3–1",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874940",
-          "date": 1791714600000,
-          "home": "Como",
-          "away": "Roma",
-          "hg": 0,
-          "ag": 0,
-          "points": 1,
-          "opponent": "Roma",
-          "venue": "Casa",
-          "score": "0–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401874821",
-      "lastMatchDate": 1797104700000,
+      "lastMatchId": "401875044",
+      "lastMatchDate": 1797699600000,
       "sourceId": "2572"
     },
     {

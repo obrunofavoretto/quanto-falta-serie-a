@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-19T18:12:54.618699+00:00",
+  "fetchedAt": "2026-12-19T21:58:29.821733+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -32,7 +32,7 @@
       "id": 2034419792,
       "name": "AC Milan",
       "sourceId": "103",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 2267057376,
@@ -44,7 +44,7 @@
       "id": 2777383916,
       "name": "Como",
       "sourceId": "2572",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 3551984340,
@@ -4363,8 +4363,30 @@
       ],
       "firstScorer": 3463794015,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401875044",
+      "date": "2026-12-19T17:00Z",
+      "home": 2034419792,
+      "away": 2777383916,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 2034419792,
+          "minute": "40",
+          "bin": 2
+        },
+        {
+          "team": 2777383916,
+          "minute": "62",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 2034419792,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 153,
+  "completedMatches": 154,
   "excluded": []
 }
