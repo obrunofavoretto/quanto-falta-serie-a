@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-19T13:59:33.100026+00:00",
+  "fetchedAt": "2026-12-19T18:12:54.618699+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -68,13 +68,23 @@
       "sourceId": "4057"
     },
     {
+      "id": 2032542557,
+      "name": "Juventus",
+      "points": 24,
+      "played": 15,
+      "goalsFor": 24,
+      "goalsAgainst": 17,
+      "position": 7,
+      "sourceId": "111"
+    },
+    {
       "id": 663567942,
       "name": "Bologna",
       "points": 22,
       "played": 15,
       "goalsFor": 19,
       "goalsAgainst": 17,
-      "position": 7,
+      "position": 8,
       "sourceId": "107"
     },
     {
@@ -84,18 +94,8 @@
       "played": 15,
       "goalsFor": 28,
       "goalsAgainst": 27,
-      "position": 8,
-      "sourceId": "105"
-    },
-    {
-      "id": 2032542557,
-      "name": "Juventus",
-      "points": 21,
-      "played": 15,
-      "goalsFor": 20,
-      "goalsAgainst": 27,
       "position": 9,
-      "sourceId": "111"
+      "sourceId": "105"
     },
     {
       "id": 3429601513,
@@ -148,14 +148,14 @@
       "sourceId": "4007"
     },
     {
-      "id": 3465326976,
-      "name": "Venezia",
-      "points": 14,
-      "played": 15,
-      "goalsFor": 20,
-      "goalsAgainst": 22,
+      "id": 611870388,
+      "name": "Sassuolo",
+      "points": 15,
+      "played": 16,
+      "goalsFor": 22,
+      "goalsAgainst": 34,
       "position": 15,
-      "sourceId": "17530"
+      "sourceId": "3997"
     },
     {
       "id": 1063453040,
@@ -178,22 +178,22 @@
       "sourceId": "109"
     },
     {
-      "id": 611870388,
-      "name": "Sassuolo",
-      "points": 12,
+      "id": 3465326976,
+      "name": "Venezia",
+      "points": 11,
       "played": 15,
-      "goalsFor": 18,
-      "goalsAgainst": 33,
+      "goalsFor": 10,
+      "goalsAgainst": 26,
       "position": 18,
-      "sourceId": "3997"
+      "sourceId": "17530"
     },
     {
       "id": 3463794015,
       "name": "Parma",
       "points": 11,
-      "played": 15,
-      "goalsFor": 11,
-      "goalsAgainst": 26,
+      "played": 16,
+      "goalsFor": 12,
+      "goalsAgainst": 30,
       "position": 19,
       "sourceId": "115"
     },
