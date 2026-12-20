@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-20T11:58:07.262858+00:00",
+  "fetchedAt": "2026-12-20T17:08:48.310106+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -172,13 +172,13 @@
         "goalsAgainst": 9
       },
       "away": {
-        "played": 8,
-        "points": 13,
-        "wins": 4,
+        "played": 9,
+        "points": 16,
+        "wins": 5,
         "draws": 1,
         "losses": 3,
-        "goalsFor": 11,
-        "goalsAgainst": 8
+        "goalsFor": 14,
+        "goalsAgainst": 9
       }
     },
     {
@@ -226,6 +226,50 @@
       }
     },
     {
+      "id": 4280391182,
+      "name": "Torino",
+      "home": {
+        "played": 8,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 4,
+        "goalsFor": 10,
+        "goalsAgainst": 13
+      },
+      "away": {
+        "played": 8,
+        "points": 9,
+        "wins": 2,
+        "draws": 3,
+        "losses": 3,
+        "goalsFor": 12,
+        "goalsAgainst": 12
+      }
+    },
+    {
+      "id": 1713673705,
+      "name": "Monza",
+      "home": {
+        "played": 7,
+        "points": 12,
+        "wins": 4,
+        "draws": 0,
+        "losses": 3,
+        "goalsFor": 14,
+        "goalsAgainst": 9
+      },
+      "away": {
+        "played": 9,
+        "points": 7,
+        "wins": 2,
+        "draws": 1,
+        "losses": 6,
+        "goalsFor": 12,
+        "goalsAgainst": 22
+      }
+    },
+    {
       "id": 3939292337,
       "name": "Genoa",
       "home": {
@@ -260,57 +304,13 @@
         "goalsAgainst": 5
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "points": 9,
         "wins": 3,
         "draws": 0,
-        "losses": 5,
-        "goalsFor": 8,
-        "goalsAgainst": 16
-      }
-    },
-    {
-      "id": 4280391182,
-      "name": "Torino",
-      "home": {
-        "played": 7,
-        "points": 7,
-        "wins": 2,
-        "draws": 1,
-        "losses": 4,
-        "goalsFor": 9,
-        "goalsAgainst": 13
-      },
-      "away": {
-        "played": 8,
-        "points": 9,
-        "wins": 2,
-        "draws": 3,
-        "losses": 3,
-        "goalsFor": 12,
-        "goalsAgainst": 12
-      }
-    },
-    {
-      "id": 1713673705,
-      "name": "Monza",
-      "home": {
-        "played": 7,
-        "points": 12,
-        "wins": 4,
-        "draws": 0,
-        "losses": 3,
-        "goalsFor": 14,
-        "goalsAgainst": 9
-      },
-      "away": {
-        "played": 8,
-        "points": 4,
-        "wins": 1,
-        "draws": 1,
         "losses": 6,
-        "goalsFor": 10,
-        "goalsAgainst": 21
+        "goalsFor": 8,
+        "goalsAgainst": 17
       }
     },
     {
@@ -361,13 +361,13 @@
       "id": 882974108,
       "name": "Fiorentina",
       "home": {
-        "played": 7,
+        "played": 8,
         "points": 6,
         "wins": 1,
         "draws": 3,
-        "losses": 3,
-        "goalsFor": 10,
-        "goalsAgainst": 14
+        "losses": 4,
+        "goalsFor": 11,
+        "goalsAgainst": 17
       },
       "away": {
         "played": 8,
@@ -383,13 +383,13 @@
       "id": 3465326976,
       "name": "Venezia",
       "home": {
-        "played": 8,
+        "played": 9,
         "points": 10,
         "wins": 3,
         "draws": 1,
-        "losses": 4,
-        "goalsFor": 7,
-        "goalsAgainst": 12
+        "losses": 5,
+        "goalsFor": 8,
+        "goalsAgainst": 14
       },
       "away": {
         "played": 7,
