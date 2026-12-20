@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-19T21:58:29.821733+00:00",
+  "fetchedAt": "2026-12-20T00:41:48.058200+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -41,9 +41,9 @@
       "id": 2267057376,
       "name": "Roma",
       "points": 33,
-      "played": 15,
+      "played": 16,
       "goalsFor": 41,
-      "goalsAgainst": 14,
+      "goalsAgainst": 17,
       "position": 4,
       "sourceId": "104"
     },
@@ -58,24 +58,24 @@
       "sourceId": "2572"
     },
     {
+      "id": 2032542557,
+      "name": "Juventus",
+      "points": 27,
+      "played": 16,
+      "goalsFor": 27,
+      "goalsAgainst": 17,
+      "position": 6,
+      "sourceId": "111"
+    },
+    {
       "id": 3551984340,
       "name": "Frosinone",
       "points": 27,
       "played": 16,
       "goalsFor": 37,
       "goalsAgainst": 32,
-      "position": 6,
-      "sourceId": "4057"
-    },
-    {
-      "id": 2032542557,
-      "name": "Juventus",
-      "points": 24,
-      "played": 15,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
       "position": 7,
-      "sourceId": "111"
+      "sourceId": "4057"
     },
     {
       "id": 663567942,

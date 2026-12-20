@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-19T21:58:29.821733+00:00",
+  "fetchedAt": "2026-12-20T00:41:48.058200+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -38,7 +38,7 @@
       "id": 2267057376,
       "name": "Roma",
       "sourceId": "104",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 2777383916,
@@ -47,16 +47,16 @@
       "completed": 16
     },
     {
+      "id": 2032542557,
+      "name": "Juventus",
+      "sourceId": "111",
+      "completed": 16
+    },
+    {
       "id": 3551984340,
       "name": "Frosinone",
       "sourceId": "4057",
       "completed": 16
-    },
-    {
-      "id": 2032542557,
-      "name": "Juventus",
-      "sourceId": "111",
-      "completed": 15
     },
     {
       "id": 663567942,
@@ -4385,8 +4385,35 @@
       ],
       "firstScorer": 2034419792,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401874813",
+      "date": "2026-12-19T19:45Z",
+      "home": 2267057376,
+      "away": 2032542557,
+      "hg": 0,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 2032542557,
+          "minute": "18",
+          "bin": 1
+        },
+        {
+          "team": 2032542557,
+          "minute": "42",
+          "bin": 2
+        },
+        {
+          "team": 2032542557,
+          "minute": "79",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 2032542557,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 154,
+  "completedMatches": 155,
   "excluded": []
 }

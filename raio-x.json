@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-19T21:58:29.821733+00:00",
+  "fetchedAt": "2026-12-20T00:41:48.058200+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -442,11 +442,24 @@
       "id": 2267057376,
       "name": "Roma",
       "points": 33,
-      "played": 15,
+      "played": 16,
       "goalsFor": 41,
-      "goalsAgainst": 14,
+      "goalsAgainst": 17,
       "position": 4,
       "recent": [
+        {
+          "id": "401874813",
+          "date": 1797709500000,
+          "home": "Roma",
+          "away": "Juventus",
+          "hg": 0,
+          "ag": 3,
+          "points": 0,
+          "opponent": "Juventus",
+          "venue": "Casa",
+          "score": "0–3",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401875007",
           "date": 1797161400000,
@@ -563,23 +576,10 @@
           "venue": "Casa",
           "score": "2–0",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874940",
-          "date": 1791714600000,
-          "home": "Como",
-          "away": "Roma",
-          "hg": 0,
-          "ag": 0,
-          "points": 1,
-          "opponent": "Como",
-          "venue": "Fora",
-          "score": "0–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401875007",
-      "lastMatchDate": 1797161400000,
+      "lastMatchId": "401874813",
+      "lastMatchDate": 1797709500000,
       "sourceId": "104"
     },
     {
@@ -727,13 +727,157 @@
       "sourceId": "2572"
     },
     {
+      "id": 2032542557,
+      "name": "Juventus",
+      "points": 27,
+      "played": 16,
+      "goalsFor": 27,
+      "goalsAgainst": 17,
+      "position": 6,
+      "recent": [
+        {
+          "id": "401874813",
+          "date": 1797709500000,
+          "home": "Roma",
+          "away": "Juventus",
+          "hg": 0,
+          "ag": 3,
+          "points": 3,
+          "opponent": "Roma",
+          "venue": "Fora",
+          "score": "3–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401874783",
+          "date": 1797277500000,
+          "home": "Juventus",
+          "away": "Monza",
+          "hg": 1,
+          "ag": 2,
+          "points": 0,
+          "opponent": "Monza",
+          "venue": "Casa",
+          "score": "1–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401875006",
+          "date": 1796576400000,
+          "home": "Juventus",
+          "away": "Udinese",
+          "hg": 4,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Udinese",
+          "venue": "Casa",
+          "score": "4–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401874994",
+          "date": 1795981500000,
+          "home": "Como",
+          "away": "Juventus",
+          "hg": 3,
+          "ag": 0,
+          "points": 0,
+          "opponent": "Como",
+          "venue": "Fora",
+          "score": "0–3",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401875008",
+          "date": 1795347000000,
+          "home": "Juventus",
+          "away": "Venezia",
+          "hg": 4,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Venezia",
+          "venue": "Casa",
+          "score": "4–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401875003",
+          "date": 1794167100000,
+          "home": "Fiorentina",
+          "away": "Juventus",
+          "hg": 2,
+          "ag": 2,
+          "points": 1,
+          "opponent": "Fiorentina",
+          "venue": "Fora",
+          "score": "2–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401874949",
+          "date": 1793562300000,
+          "home": "Juventus",
+          "away": "Napoli",
+          "hg": 2,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Napoli",
+          "venue": "Casa",
+          "score": "2–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401874988",
+          "date": 1793216700000,
+          "home": "Genoa",
+          "away": "Juventus",
+          "hg": 2,
+          "ag": 0,
+          "points": 0,
+          "opponent": "Genoa",
+          "venue": "Fora",
+          "score": "0–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401874772",
+          "date": 1792947600000,
+          "home": "Lecce",
+          "away": "Juventus",
+          "hg": 0,
+          "ag": 2,
+          "points": 3,
+          "opponent": "Lecce",
+          "venue": "Fora",
+          "score": "2–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401874765",
+          "date": 1792349100000,
+          "home": "Juventus",
+          "away": "Lazio",
+          "hg": 0,
+          "ag": 3,
+          "points": 0,
+          "opponent": "Lazio",
+          "venue": "Casa",
+          "score": "0–3",
+          "round": "Rodada a confirmar"
+        }
+      ],
+      "lastMatchId": "401874813",
+      "lastMatchDate": 1797709500000,
+      "sourceId": "111"
+    },
+    {
       "id": 3551984340,
       "name": "Frosinone",
       "points": 27,
       "played": 16,
       "goalsFor": 37,
       "goalsAgainst": 32,
-      "position": 6,
+      "position": 7,
       "recent": [
         {
           "id": "401875016",
@@ -869,150 +1013,6 @@
       "lastMatchId": "401875016",
       "lastMatchDate": 1797615000000,
       "sourceId": "4057"
-    },
-    {
-      "id": 2032542557,
-      "name": "Juventus",
-      "points": 24,
-      "played": 15,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
-      "position": 7,
-      "recent": [
-        {
-          "id": "401874783",
-          "date": 1797277500000,
-          "home": "Juventus",
-          "away": "Monza",
-          "hg": 1,
-          "ag": 2,
-          "points": 0,
-          "opponent": "Monza",
-          "venue": "Casa",
-          "score": "1–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401875006",
-          "date": 1796576400000,
-          "home": "Juventus",
-          "away": "Udinese",
-          "hg": 4,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Udinese",
-          "venue": "Casa",
-          "score": "4–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874994",
-          "date": 1795981500000,
-          "home": "Como",
-          "away": "Juventus",
-          "hg": 3,
-          "ag": 0,
-          "points": 0,
-          "opponent": "Como",
-          "venue": "Fora",
-          "score": "0–3",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401875008",
-          "date": 1795347000000,
-          "home": "Juventus",
-          "away": "Venezia",
-          "hg": 4,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Venezia",
-          "venue": "Casa",
-          "score": "4–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401875003",
-          "date": 1794167100000,
-          "home": "Fiorentina",
-          "away": "Juventus",
-          "hg": 2,
-          "ag": 2,
-          "points": 1,
-          "opponent": "Fiorentina",
-          "venue": "Fora",
-          "score": "2–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874949",
-          "date": 1793562300000,
-          "home": "Juventus",
-          "away": "Napoli",
-          "hg": 2,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Napoli",
-          "venue": "Casa",
-          "score": "2–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874988",
-          "date": 1793216700000,
-          "home": "Genoa",
-          "away": "Juventus",
-          "hg": 2,
-          "ag": 0,
-          "points": 0,
-          "opponent": "Genoa",
-          "venue": "Fora",
-          "score": "0–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874772",
-          "date": 1792947600000,
-          "home": "Lecce",
-          "away": "Juventus",
-          "hg": 0,
-          "ag": 2,
-          "points": 3,
-          "opponent": "Lecce",
-          "venue": "Fora",
-          "score": "2–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874765",
-          "date": 1792349100000,
-          "home": "Juventus",
-          "away": "Lazio",
-          "hg": 0,
-          "ag": 3,
-          "points": 0,
-          "opponent": "Lazio",
-          "venue": "Casa",
-          "score": "0–3",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401874764",
-          "date": 1791744300000,
-          "home": "Cagliari",
-          "away": "Juventus",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Cagliari",
-          "venue": "Fora",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
-        }
-      ],
-      "lastMatchId": "401874783",
-      "lastMatchDate": 1797277500000,
-      "sourceId": "111"
     },
     {
       "id": 663567942,
@@ -2905,17 +2905,17 @@
       "status": "pending"
     },
     {
-      "id": "2141390539-3551984340",
+      "id": "2141390539-2032542557",
       "home": 2141390539,
-      "away": 3551984340,
+      "away": 2032542557,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "2141390539-2032542557",
+      "id": "2141390539-3551984340",
       "home": 2141390539,
-      "away": 2032542557,
+      "away": 3551984340,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3001,17 +3001,17 @@
       "status": "pending"
     },
     {
-      "id": "3417040367-3551984340",
+      "id": "3417040367-2032542557",
       "home": 3417040367,
-      "away": 3551984340,
+      "away": 2032542557,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "3417040367-2032542557",
+      "id": "3417040367-3551984340",
       "home": 3417040367,
-      "away": 2032542557,
+      "away": 3551984340,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3185,14 +3185,6 @@
       "status": "pending"
     },
     {
-      "id": "2267057376-2032542557",
-      "home": 2267057376,
-      "away": 2032542557,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
       "id": "2267057376-663567942",
       "home": 2267057376,
       "away": 663567942,
@@ -3345,86 +3337,6 @@
       "status": "pending"
     },
     {
-      "id": "3551984340-2034419792",
-      "home": 3551984340,
-      "away": 2034419792,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3551984340-2267057376",
-      "home": 3551984340,
-      "away": 2267057376,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3551984340-663567942",
-      "home": 3551984340,
-      "away": 663567942,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3551984340-2503137536",
-      "home": 3551984340,
-      "away": 2503137536,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3551984340-3429601513",
-      "home": 3551984340,
-      "away": 3429601513,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3551984340-3939292337",
-      "home": 3551984340,
-      "away": 3939292337,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3551984340-3980540039",
-      "home": 3551984340,
-      "away": 3980540039,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3551984340-1713673705",
-      "home": 3551984340,
-      "away": 1713673705,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3551984340-882974108",
-      "home": 3551984340,
-      "away": 882974108,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3551984340-3350935335",
-      "home": 3551984340,
-      "away": 3350935335,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
       "id": "2032542557-3417040367",
       "home": 2032542557,
       "away": 3417040367,
@@ -3513,6 +3425,86 @@
       "status": "pending"
     },
     {
+      "id": "3551984340-2034419792",
+      "home": 3551984340,
+      "away": 2034419792,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3551984340-2267057376",
+      "home": 3551984340,
+      "away": 2267057376,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3551984340-663567942",
+      "home": 3551984340,
+      "away": 663567942,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3551984340-2503137536",
+      "home": 3551984340,
+      "away": 2503137536,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3551984340-3429601513",
+      "home": 3551984340,
+      "away": 3429601513,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3551984340-3939292337",
+      "home": 3551984340,
+      "away": 3939292337,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3551984340-3980540039",
+      "home": 3551984340,
+      "away": 3980540039,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3551984340-1713673705",
+      "home": 3551984340,
+      "away": 1713673705,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3551984340-882974108",
+      "home": 3551984340,
+      "away": 882974108,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3551984340-3350935335",
+      "home": 3551984340,
+      "away": 3350935335,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "663567942-2034419792",
       "home": 663567942,
       "away": 2034419792,
@@ -3529,17 +3521,17 @@
       "status": "pending"
     },
     {
-      "id": "663567942-3551984340",
+      "id": "663567942-2032542557",
       "home": 663567942,
-      "away": 3551984340,
+      "away": 2032542557,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "663567942-2032542557",
+      "id": "663567942-3551984340",
       "home": 663567942,
-      "away": 2032542557,
+      "away": 3551984340,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3977,17 +3969,17 @@
       "status": "pending"
     },
     {
-      "id": "4280391182-3551984340",
+      "id": "4280391182-2032542557",
       "home": 4280391182,
-      "away": 3551984340,
+      "away": 2032542557,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "4280391182-2032542557",
+      "id": "4280391182-3551984340",
       "home": 4280391182,
-      "away": 2032542557,
+      "away": 3551984340,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -4097,17 +4089,17 @@
       "status": "pending"
     },
     {
-      "id": "1713673705-3551984340",
+      "id": "1713673705-2032542557",
       "home": 1713673705,
-      "away": 3551984340,
+      "away": 2032542557,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "1713673705-2032542557",
+      "id": "1713673705-3551984340",
       "home": 1713673705,
-      "away": 2032542557,
+      "away": 3551984340,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -4457,17 +4449,17 @@
       "status": "pending"
     },
     {
-      "id": "3465326976-3551984340",
+      "id": "3465326976-2032542557",
       "home": 3465326976,
-      "away": 3551984340,
+      "away": 2032542557,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "3465326976-2032542557",
+      "id": "3465326976-3551984340",
       "home": 3465326976,
-      "away": 2032542557,
+      "away": 3551984340,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -4553,17 +4545,17 @@
       "status": "pending"
     },
     {
-      "id": "3463794015-3551984340",
+      "id": "3463794015-2032542557",
       "home": 3463794015,
-      "away": 3551984340,
+      "away": 2032542557,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "3463794015-2032542557",
+      "id": "3463794015-3551984340",
       "home": 3463794015,
-      "away": 2032542557,
+      "away": 3551984340,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"

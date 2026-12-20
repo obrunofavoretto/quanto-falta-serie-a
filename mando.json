@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-19T21:58:29.821733+00:00",
+  "fetchedAt": "2026-12-20T00:41:48.058200+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -75,13 +75,13 @@
       "id": 2267057376,
       "name": "Roma",
       "home": {
-        "played": 7,
+        "played": 8,
         "points": 19,
         "wins": 6,
         "draws": 1,
-        "losses": 0,
+        "losses": 1,
         "goalsFor": 21,
-        "goalsAgainst": 5
+        "goalsAgainst": 8
       },
       "away": {
         "played": 8,
@@ -116,6 +116,28 @@
       }
     },
     {
+      "id": 2032542557,
+      "name": "Juventus",
+      "home": {
+        "played": 8,
+        "points": 16,
+        "wins": 5,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 16,
+        "goalsAgainst": 6
+      },
+      "away": {
+        "played": 8,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 3,
+        "goalsFor": 11,
+        "goalsAgainst": 11
+      }
+    },
+    {
       "id": 3551984340,
       "name": "Frosinone",
       "home": {
@@ -135,28 +157,6 @@
         "losses": 3,
         "goalsFor": 12,
         "goalsAgainst": 16
-      }
-    },
-    {
-      "id": 2032542557,
-      "name": "Juventus",
-      "home": {
-        "played": 8,
-        "points": 16,
-        "wins": 5,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 16,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 7,
-        "points": 8,
-        "wins": 2,
-        "draws": 2,
-        "losses": 3,
-        "goalsFor": 8,
-        "goalsAgainst": 11
       }
     },
     {
