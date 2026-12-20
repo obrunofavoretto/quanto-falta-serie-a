@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-20T17:08:48.310106+00:00",
+  "fetchedAt": "2026-12-20T21:24:46.492391+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -89,15 +89,15 @@
       "completed": 16
     },
     {
-      "id": 3939292337,
-      "name": "Genoa",
-      "sourceId": "3263",
-      "completed": 15
-    },
-    {
       "id": 3980540039,
       "name": "Cagliari",
       "sourceId": "2925",
+      "completed": 16
+    },
+    {
+      "id": 3939292337,
+      "name": "Genoa",
+      "sourceId": "3263",
       "completed": 16
     },
     {
@@ -119,6 +119,12 @@
       "completed": 16
     },
     {
+      "id": 3350935335,
+      "name": "Udinese",
+      "sourceId": "118",
+      "completed": 16
+    },
+    {
       "id": 3465326976,
       "name": "Venezia",
       "sourceId": "17530",
@@ -129,12 +135,6 @@
       "name": "Parma",
       "sourceId": "115",
       "completed": 16
-    },
-    {
-      "id": 3350935335,
-      "name": "Udinese",
-      "sourceId": "118",
-      "completed": 15
     }
   ],
   "matches": [
@@ -4488,8 +4488,30 @@
       ],
       "firstScorer": 3465326976,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401875045",
+      "date": "2026-12-20T17:00Z",
+      "home": 3939292337,
+      "away": 3350935335,
+      "hg": 0,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 3350935335,
+          "minute": "68",
+          "bin": 5
+        },
+        {
+          "team": 3350935335,
+          "minute": "77",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 3350935335,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 158,
+  "completedMatches": 159,
   "excluded": []
 }
