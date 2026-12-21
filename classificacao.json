@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-21T07:08:53.985780+00:00",
+  "fetchedAt": "2026-12-21T17:48:11.974119+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -58,13 +58,23 @@
       "sourceId": "2572"
     },
     {
+      "id": 2032542557,
+      "name": "Juventus",
+      "points": 27,
+      "played": 16,
+      "goalsFor": 27,
+      "goalsAgainst": 17,
+      "position": 6,
+      "sourceId": "111"
+    },
+    {
       "id": 3551984340,
       "name": "Frosinone",
       "points": 27,
       "played": 16,
       "goalsFor": 37,
       "goalsAgainst": 32,
-      "position": 6,
+      "position": 7,
       "sourceId": "4057"
     },
     {
@@ -74,18 +84,8 @@
       "played": 16,
       "goalsFor": 22,
       "goalsAgainst": 18,
-      "position": 7,
-      "sourceId": "107"
-    },
-    {
-      "id": 2032542557,
-      "name": "Juventus",
-      "points": 24,
-      "played": 16,
-      "goalsFor": 23,
-      "goalsAgainst": 27,
       "position": 8,
-      "sourceId": "111"
+      "sourceId": "107"
     },
     {
       "id": 2503137536,
@@ -158,23 +158,13 @@
       "sourceId": "3997"
     },
     {
-      "id": 3465326976,
-      "name": "Venezia",
-      "points": 14,
-      "played": 16,
-      "goalsFor": 21,
-      "goalsAgainst": 24,
-      "position": 16,
-      "sourceId": "17530"
-    },
-    {
       "id": 1063453040,
       "name": "Lecce",
       "points": 13,
       "played": 16,
       "goalsFor": 15,
       "goalsAgainst": 33,
-      "position": 17,
+      "position": 16,
       "sourceId": "113"
     },
     {
@@ -184,7 +174,7 @@
       "played": 16,
       "goalsFor": 21,
       "goalsAgainst": 34,
-      "position": 18,
+      "position": 17,
       "sourceId": "109"
     },
     {
@@ -194,8 +184,18 @@
       "played": 16,
       "goalsFor": 18,
       "goalsAgainst": 33,
-      "position": 19,
+      "position": 18,
       "sourceId": "118"
+    },
+    {
+      "id": 3465326976,
+      "name": "Venezia",
+      "points": 11,
+      "played": 16,
+      "goalsFor": 11,
+      "goalsAgainst": 28,
+      "position": 19,
+      "sourceId": "17530"
     },
     {
       "id": 3463794015,

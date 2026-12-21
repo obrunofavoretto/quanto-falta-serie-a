@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-12-21T07:08:53.985780+00:00",
+  "fetchedAt": "2026-12-21T17:48:11.974119+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -47,6 +47,12 @@
       "completed": 16
     },
     {
+      "id": 2032542557,
+      "name": "Juventus",
+      "sourceId": "111",
+      "completed": 16
+    },
+    {
       "id": 3551984340,
       "name": "Frosinone",
       "sourceId": "4057",
@@ -56,12 +62,6 @@
       "id": 663567942,
       "name": "Bologna",
       "sourceId": "107",
-      "completed": 16
-    },
-    {
-      "id": 2032542557,
-      "name": "Juventus",
-      "sourceId": "111",
       "completed": 16
     },
     {
@@ -107,12 +107,6 @@
       "completed": 16
     },
     {
-      "id": 3465326976,
-      "name": "Venezia",
-      "sourceId": "17530",
-      "completed": 16
-    },
-    {
       "id": 1063453040,
       "name": "Lecce",
       "sourceId": "113",
@@ -128,6 +122,12 @@
       "id": 3350935335,
       "name": "Udinese",
       "sourceId": "118",
+      "completed": 16
+    },
+    {
+      "id": 3465326976,
+      "name": "Venezia",
+      "sourceId": "17530",
       "completed": 16
     },
     {
@@ -3272,6 +3272,38 @@
         }
       ],
       "firstScorer": 3429601513,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401875008",
+      "date": "2026-11-22T11:30Z",
+      "home": 2032542557,
+      "away": 3465326976,
+      "hg": 4,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 2032542557,
+          "minute": "53",
+          "bin": 4
+        },
+        {
+          "team": 2032542557,
+          "minute": "59",
+          "bin": 4
+        },
+        {
+          "team": 2032542557,
+          "minute": "65",
+          "bin": 5
+        },
+        {
+          "team": 2032542557,
+          "minute": "71",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 2032542557,
       "firstGoalStatus": "known"
     },
     {
