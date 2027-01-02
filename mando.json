@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2027-01-02T08:58:31.672177+00:00",
+  "fetchedAt": "2027-01-02T16:06:43.414351+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -18,13 +18,13 @@
         "goalsAgainst": 8
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "points": 22,
         "wins": 7,
         "draws": 1,
-        "losses": 0,
-        "goalsFor": 23,
-        "goalsAgainst": 7
+        "losses": 1,
+        "goalsFor": 25,
+        "goalsAgainst": 12
       }
     },
     {
@@ -204,6 +204,28 @@
       }
     },
     {
+      "id": 4280391182,
+      "name": "Torino",
+      "home": {
+        "played": 9,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 4,
+        "goalsFor": 12,
+        "goalsAgainst": 14
+      },
+      "away": {
+        "played": 8,
+        "points": 9,
+        "wins": 2,
+        "draws": 3,
+        "losses": 3,
+        "goalsFor": 12,
+        "goalsAgainst": 12
+      }
+    },
+    {
       "id": 3429601513,
       "name": "Napoli",
       "home": {
@@ -226,25 +248,25 @@
       }
     },
     {
-      "id": 4280391182,
-      "name": "Torino",
+      "id": 3980540039,
+      "name": "Cagliari",
       "home": {
         "played": 8,
-        "points": 10,
+        "points": 11,
         "wins": 3,
-        "draws": 1,
-        "losses": 4,
-        "goalsFor": 10,
-        "goalsAgainst": 13
+        "draws": 2,
+        "losses": 3,
+        "goalsFor": 5,
+        "goalsAgainst": 6
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "points": 9,
-        "wins": 2,
-        "draws": 3,
-        "losses": 3,
-        "goalsFor": 12,
-        "goalsAgainst": 12
+        "wins": 3,
+        "draws": 0,
+        "losses": 6,
+        "goalsFor": 8,
+        "goalsAgainst": 17
       }
     },
     {
@@ -270,28 +292,6 @@
       }
     },
     {
-      "id": 3980540039,
-      "name": "Cagliari",
-      "home": {
-        "played": 7,
-        "points": 8,
-        "wins": 2,
-        "draws": 2,
-        "losses": 3,
-        "goalsFor": 3,
-        "goalsAgainst": 5
-      },
-      "away": {
-        "played": 9,
-        "points": 9,
-        "wins": 3,
-        "draws": 0,
-        "losses": 6,
-        "goalsFor": 8,
-        "goalsAgainst": 17
-      }
-    },
-    {
       "id": 3939292337,
       "name": "Genoa",
       "home": {
@@ -304,13 +304,35 @@
         "goalsAgainst": 14
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 6,
         "wins": 2,
         "draws": 0,
-        "losses": 5,
-        "goalsFor": 5,
-        "goalsAgainst": 13
+        "losses": 6,
+        "goalsFor": 6,
+        "goalsAgainst": 15
+      }
+    },
+    {
+      "id": 882974108,
+      "name": "Fiorentina",
+      "home": {
+        "played": 9,
+        "points": 9,
+        "wins": 2,
+        "draws": 3,
+        "losses": 4,
+        "goalsFor": 16,
+        "goalsAgainst": 19
+      },
+      "away": {
+        "played": 8,
+        "points": 6,
+        "wins": 2,
+        "draws": 0,
+        "losses": 6,
+        "goalsFor": 10,
+        "goalsAgainst": 17
       }
     },
     {
@@ -358,28 +380,6 @@
       }
     },
     {
-      "id": 882974108,
-      "name": "Fiorentina",
-      "home": {
-        "played": 8,
-        "points": 6,
-        "wins": 1,
-        "draws": 3,
-        "losses": 4,
-        "goalsFor": 11,
-        "goalsAgainst": 17
-      },
-      "away": {
-        "played": 8,
-        "points": 6,
-        "wins": 2,
-        "draws": 0,
-        "losses": 6,
-        "goalsFor": 10,
-        "goalsAgainst": 17
-      }
-    },
-    {
       "id": 3350935335,
       "name": "Udinese",
       "home": {
@@ -402,28 +402,6 @@
       }
     },
     {
-      "id": 3465326976,
-      "name": "Venezia",
-      "home": {
-        "played": 9,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 5,
-        "goalsFor": 8,
-        "goalsAgainst": 14
-      },
-      "away": {
-        "played": 7,
-        "points": 1,
-        "wins": 0,
-        "draws": 1,
-        "losses": 6,
-        "goalsFor": 3,
-        "goalsAgainst": 14
-      }
-    },
-    {
       "id": 3463794015,
       "name": "Parma",
       "home": {
@@ -443,6 +421,28 @@
         "losses": 7,
         "goalsFor": 6,
         "goalsAgainst": 17
+      }
+    },
+    {
+      "id": 3465326976,
+      "name": "Venezia",
+      "home": {
+        "played": 9,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 5,
+        "goalsFor": 8,
+        "goalsAgainst": 14
+      },
+      "away": {
+        "played": 8,
+        "points": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 7,
+        "goalsFor": 4,
+        "goalsAgainst": 16
       }
     }
   ]

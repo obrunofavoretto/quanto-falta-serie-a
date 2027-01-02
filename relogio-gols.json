@@ -1,7 +1,7 @@
 {
   "league": "ita-serie-a",
   "season": 2026,
-  "fetchedAt": "2027-01-02T08:58:31.672177+00:00",
+  "fetchedAt": "2027-01-02T16:06:43.414351+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/ita.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 2141390539,
       "name": "Lazio",
       "sourceId": "112",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 3417040367,
@@ -71,16 +71,22 @@
       "completed": 16
     },
     {
+      "id": 4280391182,
+      "name": "Torino",
+      "sourceId": "239",
+      "completed": 17
+    },
+    {
       "id": 3429601513,
       "name": "Napoli",
       "sourceId": "114",
       "completed": 16
     },
     {
-      "id": 4280391182,
-      "name": "Torino",
-      "sourceId": "239",
-      "completed": 16
+      "id": 3980540039,
+      "name": "Cagliari",
+      "sourceId": "2925",
+      "completed": 17
     },
     {
       "id": 1713673705,
@@ -89,16 +95,16 @@
       "completed": 16
     },
     {
-      "id": 3980540039,
-      "name": "Cagliari",
-      "sourceId": "2925",
-      "completed": 16
-    },
-    {
       "id": 3939292337,
       "name": "Genoa",
       "sourceId": "3263",
-      "completed": 16
+      "completed": 17
+    },
+    {
+      "id": 882974108,
+      "name": "Fiorentina",
+      "sourceId": "109",
+      "completed": 17
     },
     {
       "id": 611870388,
@@ -113,21 +119,9 @@
       "completed": 16
     },
     {
-      "id": 882974108,
-      "name": "Fiorentina",
-      "sourceId": "109",
-      "completed": 16
-    },
-    {
       "id": 3350935335,
       "name": "Udinese",
       "sourceId": "118",
-      "completed": 16
-    },
-    {
-      "id": 3465326976,
-      "name": "Venezia",
-      "sourceId": "17530",
       "completed": 16
     },
     {
@@ -135,6 +129,12 @@
       "name": "Parma",
       "sourceId": "115",
       "completed": 16
+    },
+    {
+      "id": 3465326976,
+      "name": "Venezia",
+      "sourceId": "17530",
+      "completed": 17
     }
   ],
   "matches": [
@@ -4544,6 +4544,6 @@
       "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 160,
+  "completedMatches": 163,
   "excluded": []
 }
